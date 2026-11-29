@@ -45,7 +45,7 @@ A curated collection of resources covering different aspects of load testing usi
 
 <!--lint ignore double-link-->
 
-* [Source code](https://github.com/locustio/locust) ⭐ 28,312 | 🐛 17 | 🌐 Python | 📅 2026-11-27
+* [Source code](https://github.com/locustio/locust) ⭐ 28,315 | 🐛 19 | 🌐 Python | 📅 2026-11-27
 * [Homepage](https://locust.io/)
 * [Documentation](https://docs.locust.io/en/latest/)
 
@@ -68,11 +68,11 @@ A curated collection of resources covering different aspects of load testing usi
 
 <!--lint ignore double-link-->
 
-* [boomer](https://github.com/myzhan/boomer) ⭐ 1,235 | 🐛 1 | 🌐 Go | 📅 2026-11-20 - A better load generator for Locust, written in Golang.
+* [boomer](https://github.com/myzhan/boomer) ⭐ 1,236 | 🐛 1 | 🌐 Go | 📅 2026-11-20 - A better load generator for Locust, written in Golang.
 * [locust4j](https://github.com/myzhan/locust4j) ⭐ 89 | 🐛 2 | 🌐 Java | 📅 2026-01-06 - A load generator for Locust, written in Java.
 * [swarm](https://github.com/anhldbk/swarm) ⭐ 36 | 🐛 5 | 🌐 Java | 📅 2025-01-03 - An elegant Java client for Locust.
 * [node-locust](https://github.com/jspdown/node-locust) ⭐ 10 | 🐛 0 | 🌐 JavaScript | 📅 2019-02-25 - A Node.js load generator for Locust.
-* [ably-boomer](https://github.com/ably/ably-boomer) ⭐ 8 | 🐛 1 | 🌐 Go | 📅 2023-02-14 - Ably load generator for Locust, based on the [boomer](https://github.com/myzhan/boomer) ⭐ 1,235 | 🐛 1 | 🌐 Go | 📅 2026-11-20 library.
+* [ably-boomer](https://github.com/ably/ably-boomer) ⭐ 8 | 🐛 1 | 🌐 Go | 📅 2023-02-14 - Ably load generator for Locust, based on the [boomer](https://github.com/myzhan/boomer) ⭐ 1,236 | 🐛 1 | 🌐 Go | 📅 2026-11-20 library.
 * [ably-locust](https://github.com/ably-labs/ably-locust) ⭐ 1 | 🐛 6 | 🌐 TypeScript | 📅 2023-07-19 - A JavaScript load generator for Locust.
 
 ### Wrappers
@@ -182,7 +182,7 @@ A curated collection of resources covering different aspects of load testing usi
 
 ### Awesome Lists
 
-* [Awesome Testing](https://github.com/TheJambo/awesome-testing) ⭐ 2,434 | 🐛 3 | 📅 2026-11-27 - A curated list of testing resources.
+* [Awesome Testing](https://github.com/TheJambo/awesome-testing) ⭐ 2,434 | 🐛 3 | 📅 2026-11-29 - A curated list of testing resources.
 * [Awesome Software Quality](https://github.com/ligurio/sqa-wiki) ⭐ 2,324 | 🐛 0 | 📅 2023-02-01 - A list of free software testing and verification resources.
 * [Awesome JMeter](https://github.com/aliesbelik/awesome-jmeter) ⭐ 811 | 🐛 3 | 🌐 HTML | 📅 2026-11-10 - Open-source load testing and performance measurement tool, written in Java.
 * [Awesome k6](https://github.com/grafana/awesome-k6) ⭐ 788 | 🐛 6 | 📅 2026-10-30 - Open-source, developer-centric performance monitoring and load testing solution.
@@ -201,4 +201,4 @@ Please take a look at the [CONTRIBUTING](CONTRIBUTING.md) guidelines first.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
